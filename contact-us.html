@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自主音乐 - 联系我们</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f7f7f9; color: #222; margin: 0; line-height: 1.75; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 24px; border-bottom: 2px solid #1f6feb; padding-bottom: 10px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #1f6feb; }
+  p, li { font-size: 15px; }
+  .card { background: #fff; border-radius: 12px; padding: 18px 20px; margin: 14px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .mail { color: #1f6feb; font-weight: 600; text-decoration: none; }
+  .copy-btn { background: #1f6feb; color: #fff; border: none; border-radius: 8px; padding: 8px 18px; font-size: 14px; cursor: pointer; margin-left: 10px; }
+  .top { display: inline-block; margin-top: 20px; color: #1f6feb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>联系我们</h1>
+<p><strong>自主音乐（SarahMusic）</strong></p>
+
+<div class="card">
+<h2>客服邮箱</h2>
+<p>
+  <a class="mail" href="mailto:1665257698@qq.com">1665257698@qq.com</a>
+  <button class="copy-btn" onclick="copyMail()">一键复制</button>
+</p>
+<p>我们会在合理时间内回复您的邮件。</p>
+</div>
+
+<div class="card">
+<h2>您可以联系我们的事项</h2>
+<ul>
+<li>使用问题咨询与功能建议</li>
+<li>购买/恢复购买遇到的问题</li>
+<li>试用与帐号相关问题</li>
+<li>歌词版权问题（我们将及时下架相关歌词缓存）</li>
+<li>数据删除请求（云端试用记录删除）</li>
+</ul>
+</div>
+
+<a class="top" href="index.html">← 返回首页</a>
+</div>
+<script>
+function copyMail() {
+  navigator.clipboard.writeText('1665257698@qq.com').then(function () {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = '已复制';
+    setTimeout(function () { btn.textContent = '一键复制'; }, 1500);
+  });
+}
+</script>
+</body>
+</html>
